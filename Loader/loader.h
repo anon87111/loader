@@ -94,6 +94,8 @@ private:
 
     void spoofCommandLine(const std::vector<std::string>& args);
 
+    bool patchAmsi();
+
     bool isNetAssembly(const std::vector<BYTE>& rawDll);
     bool executeNetAssembly(const std::vector<BYTE>& assemblyBytes, const std::vector<std::string>& args = {});
 
